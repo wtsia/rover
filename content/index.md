@@ -5,13 +5,4 @@ draft: false
 
 Welcome to Rover, a site for storing my posts.
 
-> [!tip] Running it locally
-> ```bash
-> npx quartz build --serve
-> ```
-
-> [!abstract] Syncing it
-> ```bash
-> npx quartz build
-> npx quartz sync
-> ```
+Check out some of my posts below to see what I've been working on!

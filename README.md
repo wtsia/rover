@@ -15,3 +15,14 @@ Quartz is a set of tools that helps you publish your [digital garden](https://jz
     <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
   </a>
 </p>
+
+> [!tip] Running it locally
+> ```bash
+> npx quartz build --serve
+> ```
+
+> [!abstract] Syncing it
+> ```bash
+> npx quartz build
+> npx quartz sync
+> ```
