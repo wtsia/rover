@@ -16,7 +16,7 @@ New to this? Do **The simple way** first. Everything in it carries over to the s
 
 At startup, a domain computer reads its GPO and script from SYSVOL, then pulls the installer from the deployment share, all as its own computer account. Admins write to both places; computers only read.
 
-&#91;embedded content: GPO deployment flow · who writes, who reads\]
+![[Pasted image 20261202224131.png]]
 
 Where each kind of file belongs:
 
